@@ -14,3 +14,18 @@
 .cxx
 local.properties
 /app/build
+
+# Large files to ignore
+*.zip
+*.apk
+*.aar
+*.jks
+*.keystore
+
+# Android Studio temporary files
+.idea/workspace.xml
+.idea/gradle.xml
+.idea/assetWizardSettings.xml
+.idea/navEditor.xml
+.idea/caches
+.idea/libraries

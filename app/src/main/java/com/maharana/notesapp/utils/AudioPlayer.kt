@@ -1,11 +1,8 @@
 package com.maharana.notesapp.utils
 
-import android.content.Context
 import android.media.MediaPlayer
-import android.net.Uri
-import java.io.File
 
-class AudioPlayer(private val context: Context) {
+class AudioPlayer {
     private var mediaPlayer: MediaPlayer? = null
     private var isAudioPlaying = false
 
